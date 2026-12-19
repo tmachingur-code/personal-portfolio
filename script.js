@@ -109,6 +109,43 @@ if (revealItems.length > 0) {
 }
 
 
+
+
+/* =========================================================
+   2. DIRECTION-AWARE HEADER
+   Hide the navigation on downward scroll and reveal it on upward scroll.
+   ========================================================= */
+
+const siteHeader = document.querySelector(".site-header");
+
+if (siteHeader) {
+    let lastScrollY = window.scrollY;
+    let scrollTicking = false;
+
+    const updateHeaderVisibility = () => {
+        const currentScrollY = window.scrollY;
+        const menuIsOpen = Boolean(
+            mainNav && mainNav.classList.contains("open")
+        );
+
+        if (currentScrollY < 100 || menuIsOpen || currentScrollY < lastScrollY - 4) {
+            siteHeader.classList.remove("header-hidden");
+        } else if (currentScrollY > lastScrollY + 4) {
+            siteHeader.classList.add("header-hidden");
+        }
+
+        lastScrollY = currentScrollY;
+        scrollTicking = false;
+    };
+
+    window.addEventListener("scroll", () => {
+        if (!scrollTicking) {
+            window.requestAnimationFrame(updateHeaderVisibility);
+            scrollTicking = true;
+        }
+    }, { passive: true });
+}
+
 /* =========================================================
    3. CURRENT YEAR
    ========================================================= */
@@ -195,4 +232,44 @@ if (contactForm) {
         }
     );
 
+}
+
+/* =========================================================
+   5. HOMEPAGE SCROLL PROGRESS + SUBTLE PORTRAIT PARALLAX
+   ========================================================= */
+const readingProgress = document.querySelector(".reading-progress span");
+const heroPortrait = document.querySelector(".home-page .hero-image img");
+const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+if (readingProgress || (heroPortrait && !reduceMotion)) {
+    let pageFramePending = false;
+
+    const updatePageMotion = () => {
+        const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = scrollableHeight > 0 ? (window.scrollY / scrollableHeight) * 100 : 0;
+
+        if (readingProgress) {
+            readingProgress.style.width = `${Math.min(100, Math.max(0, progress))}%`;
+        }
+
+        if (heroPortrait && !reduceMotion) {
+            const hero = document.querySelector(".home-page .hero-section");
+            const heroBottom = hero ? hero.getBoundingClientRect().bottom : 0;
+            if (hero && heroBottom > 0) {
+                const drift = Math.min(18, Math.max(-8, window.scrollY * 0.035));
+                heroPortrait.style.transform = `translateY(${drift}px)`;
+            }
+        }
+
+        pageFramePending = false;
+    };
+
+    window.addEventListener("scroll", () => {
+        if (!pageFramePending) {
+            window.requestAnimationFrame(updatePageMotion);
+            pageFramePending = true;
+        }
+    }, { passive: true });
+
+    updatePageMotion();
 }

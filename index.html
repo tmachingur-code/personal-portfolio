@@ -15,7 +15,7 @@
     <script src="script.js" defer></script>
 </head>
 
-<body>
+<body class="home-page">
 
     <a class="skip-link" href="#main-content">
         Skip to content
@@ -25,6 +25,8 @@
     <!-- =========================
          NAVIGATION
     ========================== -->
+
+    <div class="reading-progress" aria-hidden="true"><span></span></div>
 
     <header class="site-header">
 
@@ -108,14 +110,16 @@
 
                 <div class="hero-content reveal">
 
-                    <p class="eyebrow">
-                        SOFTWARE ENGINEERING · AI · DATA
+                    <p class="eyebrow hero-kicker">
+                        SOFTWARE ENGINEERING <i></i> AI <i></i> DATA
                     </p>
 
                     <h1>
-                        Hi, I'm
-                        <span>Tsungirirai<br>Machingura.</span>
+                        <span class="hero-greeting">Hello, I'm</span>
+                        <span class="hero-name">Tsungirirai<br>Machingura<span class="hero-period">.</span></span>
                     </h1>
+
+                    <p class="hero-location">HARARE, ZIMBABWE <span>—</span> BASED IN KIGALI, RWANDA</p>
 
                     <p class="hero-description">
                         I build software, explore artificial intelligence,
@@ -157,7 +161,7 @@
                 <div class="hero-image reveal">
 
                     <div class="image-label">
-                        CURRENTLY LEARNING
+                        <span class="status-dot"></span> CURIOUS BY NATURE. BUILDER BY CHOICE.
                     </div>
 
                     <img
@@ -166,13 +170,23 @@
                     >
 
                     <div class="image-caption">
-                        <span>01</span>
+                        <span>01 / 04</span>
                         Building. Learning. Improving.
+                    </div>
+
+                    <div class="portrait-note">
+                        <span>MY APPROACH</span>
+                        Learn deeply.<br>Build with purpose.
                     </div>
 
                 </div>
 
             </div>
+
+            <a class="hero-scroll-cue" href="#intro">
+                <span>SCROLL TO EXPLORE</span>
+                <b aria-hidden="true">↓</b>
+            </a>
 
         </section>
 
@@ -181,7 +195,7 @@
              INTRODUCTION
         ========================== -->
 
-        <section class="intro-section">
+        <section class="intro-section" id="intro">
 
             <div class="section-container intro-layout">
 
@@ -234,8 +248,9 @@
                         </p>
 
                         <h2>
-                            Things I've built
+                            Things I've built<span class="heading-period">.</span>
                         </h2>
+                        <p class="work-heading-note">A selection of experiments, products and ideas shaped by curiosity and real-world problems.</p>
                     </div>
 
                     <a class="text-link" href="projects.html">
@@ -247,108 +262,42 @@
 
 
                 <div class="project-list">
-
-
-                    <a
-                        class="project-row reveal"
-                        href="projects.html"
-                    >
-
-                        <div class="project-number">
-                            01
-                        </div>
-
+                    <a class="project-row reveal" href="projects.html">
+                        <div class="project-number">01</div>
                         <div class="project-info">
-
-                            <p class="project-category">
-                                AI · AGRICULTURE
-                            </p>
-
-                            <h3>
-                                AgriSpark Rwanda
-                            </h3>
-
-                            <p>
-                                AI-powered crop diagnosis designed
-                                to help Rwandan farmers identify
-                                crop diseases and receive useful guidance.
-                            </p>
-
+                            <p class="project-category">BUSINESS OPERATIONS · FULL-STACK</p>
+                            <h3>ZafariFlow</h3>
+                            <p>Internal operations platform for managing customer orders, developer assignments, referrals, commissions and project progress.</p>
                         </div>
-
-                        <span class="project-arrow">
-                            ↗
-                        </span>
-
+                        <span class="project-arrow">↗</span>
                     </a>
-
-
-                    <a
-                        class="project-row reveal"
-                        href="projects.html"
-                    >
-
-                        <div class="project-number">
-                            02
-                        </div>
-
+                    <a class="project-row reveal" href="projects.html">
+                        <div class="project-number">02</div>
                         <div class="project-info">
-
-                            <p class="project-category">
-                                BACKEND · API
-                            </p>
-
-                            <h3>
-                                Product Inventory API
-                            </h3>
-
-                            <p>
-                                A REST API for managing products
-                                using structured routes, controllers
-                                and models.
-                            </p>
-
+                            <p class="project-category">ENVIRONMENTAL INTELLIGENCE · BACKEND</p>
+                            <h3>KigaliPulse</h3>
+                            <p>Weather and air-quality platform combining external data APIs with a multi-tier deployment architecture.</p>
                         </div>
-
-                        <span class="project-arrow">
-                            ↗
-                        </span>
-
+                        <span class="project-arrow">↗</span>
                     </a>
-
-
-                    <a
-                        class="project-row reveal"
-                        href="projects.html"
-                    >
-
-                        <div class="project-number">
-                            03
-                        </div>
-
+                    <a class="project-row reveal" href="projects.html">
+                        <div class="project-number">03</div>
                         <div class="project-info">
-
-                            <p class="project-category">
-                                LINUX · AUTOMATION
-                            </p>
-
-                            <h3>
-                                Attendance Tracker Deployment Agent
-                            </h3>
-
-                            <p>
-                                A Bash automation tool for deployment,
-                                configuration and archiving tasks.
-                            </p>
-
+                            <p class="project-category">FINANCIAL WELLNESS · FRONTEND</p>
+                            <h3>MariFlow – Student Finance Tracker</h3>
+                            <p>Responsive student finance app for tracking transactions, budgets and spending insights.</p>
                         </div>
-
-                        <span class="project-arrow">
-                            ↗
-                        </span>
-
+                        <span class="project-arrow">↗</span>
                     </a>
-
+                    <a class="project-row reveal" href="projects.html">
+                        <div class="project-number">04</div>
+                        <div class="project-info">
+                            <p class="project-category">AI · AGRICULTURE</p>
+                            <h3>AgriSpark Rwanda</h3>
+                            <p>AI-powered crop diagnosis concept created to help farmers identify crop diseases and access practical guidance.</p>
+                        </div>
+                        <span class="project-arrow">↗</span>
+                    </a>
                 </div>
 
             </div>

@@ -1,52 +1,53 @@
-# Personal Portfolio & Student Blog
+# Tsungirirai Machingura — Personal Portfolio
 
-A responsive multi-page personal portfolio and student blog website built with HTML5 and CSS3.
-
-The website showcases my background, projects, learning journey, certifications, interests, and contact information.
+A responsive, multi-page portfolio showcasing my software engineering journey, selected projects, technical interests, certifications, writing and ways to connect.
 
 ## Pages
+- **Home** — Introduction and featured work
+- **About Me** — Background, learning approach, skills and certifications
+- **Projects** — Selected software, business operations, finance, environmental technology and AI projects
+- **Blog** — Writing and reflections on technology and learning
+- **Contact** — Contact information and message form
 
-- **Home** — Introduction and current focus
-- **About Me** — Learning journey, skills, interests, and certifications
-- **Projects** — Selected software and technology projects
-- **Blog** — Reflections on software engineering and technology
-- **Contact** — Contact information and contact form
+## Featured Projects
+- **ZafariFlow** — Internal business operations and project management platform built with Node.js, Express and SQLite.
+- **KigaliPulse** — Weather and air-quality intelligence platform using Node.js, Express and external data APIs, deployed with NGINX and HAProxy.
+- **MariFlow** — Student finance tracker built with HTML, CSS and vanilla JavaScript, with transaction management, budgets, dashboard insights and JSON backup/restore.
+- **AgriSpark Rwanda** — AI-powered crop diagnosis concept developed by a team that placed first among 58 teams at the ALU E-Lab Final Pitch.
+
+## Interaction and visual features
+- Editorial project cards with a scroll-stacking presentation on larger screens
+- Scroll-reveal transitions for content sections
+- Navigation that hides while scrolling down and returns while scrolling up
+- Responsive project layouts and reduced-motion support
 
 ## Technologies
-
 - HTML5
-- CSS3
-- CSS Grid
-- Flexbox
-- Responsive Design
+- CSS3 (Grid, Flexbox, responsive layouts)
+- JavaScript
+- Accessible semantic markup
+- Git and GitHub Pages
 
-## Features
+## Run locally
+1. Download or clone this repository.
+2. Open `index.html` in a modern browser.
 
-- Responsive multi-page layout
-- Persistent sidebar navigation
-- Project showcase
-- Certification section
-- Blog section
-- Contact form
-- GitHub and LinkedIn links
-- Mobile-friendly design
+No build step or package installation is required.
 
-## Project Structure
-
-```text
-personal-portfolio/
-├── index.html
-├── about.html
-├── projects.html
-├── blog.html
-├── contact.html
-├── styles.css
-├── README.md
-```
-## Lets connect
+## Connect
 - GitHub: https://github.com/tmachingur-code
 - LinkedIn: https://linkedin.com/in/tsungi
 
-## Purpose
+## Homepage experience
 
-Created as part of my Software Engineering learning journey to practice building and structuring a responsive multi-page website using HTML and CSS.
+The homepage uses an immersive editorial hero with oversized typography, a framed portrait, a subtle grid backdrop, a scroll cue and a reading-progress line. The introduction and selected-work sections form a clearer visual story from personal motivation to featured projects. Motion is intentionally restrained and respects the user's reduced-motion preference.
+
+
+## Personal story sections
+- Editorial education timeline covering O Level, A Level and university.
+- Work and leadership experience cards for ZafariTech, IEEE ALU Student Branch and student representation.
+- Categorised skill showcase covering software development, data, infrastructure and leadership.
+- Responsive layouts, scroll reveal transitions and reduced-motion support.
+
+- Streamlined About page focused on education, professional/branch leadership experience, skills and certificates.
+- Improved contrast for experience tags and simplified the homepage portrait framing.
